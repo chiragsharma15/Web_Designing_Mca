@@ -1,0 +1,12 @@
+.navbar ul li{
+    /* display: inline-block; */
+    margin-right: 20px;
+    font-size: 20px;
+    list-style: none;
+    float: left;
+    
+}
+
+li::first-letter{
+    text-transform: capitalize;
+}
